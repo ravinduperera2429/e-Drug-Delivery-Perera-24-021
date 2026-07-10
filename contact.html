@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | e-Drug-Delivery</title>
+<meta name="description" content="Get in touch with e-Drug-Delivery for order support, product questions, or partnership inquiries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="pulse-dot"></span>e<span class="brand-e">Drug</span>-Delivery</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="medicines.html">Medicines</a></li>
+      <li><a href="order.html">Order</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="cart-btn" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+        <span class="cart-count">0</span>
+      </button>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <div class="breadcrumb">Home / <span>Contact</span></div>
+    <div class="eyebrow" style="justify-content:center">We're Here to Help</div>
+    <h1>Get in touch with our team</h1>
+    <p>Questions about a medicine, an order, or a delivery? Reach out and we'll respond as quickly as we can.</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="contact-info-grid">
+      <div class="glass-card contact-info-card reveal">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.68 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0122 16.92z"/></svg></div>
+        <h4>Call Us</h4>
+        <p>+94 11 000 0000<br>Mon – Sun, 24 hours</p>
+      </div>
+      <div class="glass-card contact-info-card reveal">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><path d="M2 6h20v12H2z"/></svg></div>
+        <h4>Email Us</h4>
+        <p>support@e-drugdelivery.lk<br>Replies within a few hours</p>
+      </div>
+      <div class="glass-card contact-info-card reveal">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1a5.5 5.5 0 10-7.8 7.8l1 1L12 21l7.8-7.5 1-1a5.5 5.5 0 000-7.9z"/></svg></div>
+        <h4>Visit Us</h4>
+        <p>Puththalam road, Kurunegala<br>Sri Lanka</p>
+      </div>
+    </div>
+
+    <div class="grid-2" style="align-items:flex-start;">
+      <div class="glass-card form-card reveal">
+        <div class="section-head left" style="margin-bottom:24px;">
+          <div class="eyebrow">Send a Message</div>
+          <h2 style="font-size:1.4rem;">We'd love to hear from you</h2>
+        </div>
+        <form data-validate novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="cName">Full Name</label>
+              <input type="text" id="cName" name="cName" placeholder="H.A.R.L.Perera" required>
+              <small class="err">Please enter your name.</small>
+            </div>
+            <div class="field">
+              <label for="cEmail">Email Address</label>
+              <input type="email" id="cEmail" name="cEmail" placeholder="Perera05@gmail.com" required>
+              <small class="err">Please enter a valid email.</small>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cSubject">Subject</label>
+            <select id="cSubject" name="cSubject" required>
+              <option value="">Select a topic</option>
+              <option>Order Support</option>
+              <option>Product Question</option>
+              <option>Delivery Issue</option>
+              <option>Partnership Inquiry</option>
+              <option>Other</option>
+            </select>
+            <small class="err">Please select a topic.</small>
+          </div>
+          <div class="field">
+            <label for="cMessage">Message</label>
+            <textarea id="cMessage" name="cMessage" placeholder="How can we help?" required></textarea>
+            <small class="err">Please enter a message.</small>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          <div class="form-success">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            <span>Thanks! Your message has been sent — we'll be in touch soon.</span>
+          </div>
+        </form>
+      </div>
+
+      <div class="reveal" style="display:flex;flex-direction:column;gap:20px;height:100%;">
+        <div class="map-box glass-card" style="padding:6px;">
+          <iframe src="https://www.google.com/maps?q=Kurunegala,Sri%20Lanka&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="e-Drug-Delivery location map"></iframe>
+        </div>
+        <div class="glass-card" style="padding:24px;">
+          <h4 style="margin-bottom:10px;font-size:1rem;">Support Hours</h4>
+          <div style="display:flex;justify-content:space-between;font-size:.88rem;color:var(--c-text-muted);padding:6px 0;border-bottom:1px dashed var(--c-border);"><span>Phone &amp; Chat Support</span><span>24 / 7</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:.88rem;color:var(--c-text-muted);padding:6px 0;"><span>Pharmacy Order Desk</span><span>7 AM – 11 PM</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="justify-content:center">FAQ</div>
+      <h2>Frequently asked questions</h2>
+      <p>A quick answer to the questions we hear most often.</p>
+    </div>
+    <div class="grid-2">
+      <div class="glass-card reveal" style="padding:26px;">
+        <h4 style="font-size:1rem;margin-bottom:8px;">Do I need a prescription for every order?</h4>
+        <p style="color:var(--c-text-muted);font-size:.9rem;margin:0;">Only items marked "Prescription" on the Medicines page require one. Our pharmacist verifies it before dispatch.</p>
+      </div>
+      <div class="glass-card reveal" style="padding:26px;">
+        <h4 style="font-size:1rem;margin-bottom:8px;">How long does delivery take?</h4>
+        <p style="color:var(--c-text-muted);font-size:.9rem;margin:0;">Most orders placed before 4 PM are delivered the same day within Colombo, and within 24–48 hours island-wide.</p>
+      </div>
+      <div class="glass-card reveal" style="padding:26px;">
+        <h4 style="font-size:1rem;margin-bottom:8px;">What payment methods are accepted?</h4>
+        <p style="color:var(--c-text-muted);font-size:.9rem;margin:0;">Cash on delivery, card on delivery, and online bank transfer are all supported at checkout.</p>
+      </div>
+      <div class="glass-card reveal" style="padding:26px;">
+        <h4 style="font-size:1rem;margin-bottom:8px;">Can I track my order?</h4>
+        <p style="color:var(--c-text-muted);font-size:.9rem;margin:0;">Yes — after checkout you'll receive updates by SMS at each stage, from confirmation to delivery.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="pulse-dot"></span>e-Drug-Delivery</div>
+        <p>How an online drug distribution center can present medicine information and deliveries clearly and safely.</p>
+      </div>
+      <div>
+        <h5>Navigate</h5>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="medicines.html">Medicines</a></li>
+          <li><a href="order.html">Order</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <ul class="footer-links">
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="contact.html#faq">FAQ</a></li>
+          <li><a href="order.html">Track Order</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Get in Touch</h5>
+        <ul class="footer-links">
+          <li>support@e-drugdelivery.lk</li>
+          <li>+94 11 000 0000</li>
+          <li>Kurunegala, Sri Lanka</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 e-Drug-Delivery. Built for Your Future.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="cart-overlay"></div>
+<aside class="cart-drawer">
+  <div class="cart-head">
+    <h3 style="margin:0;font-size:1.1rem;">Your Cart</h3>
+    <button class="cart-close" aria-label="Close cart">&times;</button>
+  </div>
+  <div class="cart-items"></div>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><span class="cart-total-amt">Rs. 0.00</span></div>
+    <button class="btn btn-primary btn-block" data-go-checkout>Checkout</button>
+  </div>
+</aside>
+
+<button class="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script src="js/script.js"></script>
+</body>
+</html>

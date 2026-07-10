@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medicines Catalog | e-Drug-Delivery</title>
+<meta name="description" content="Browse e-Drug-Delivery's full medicine catalog with clear descriptions, categories and prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="pulse-dot"></span>e<span class="brand-e">Drug</span>-Delivery</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="medicines.html">Medicines</a></li>
+      <li><a href="order.html">Order</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="cart-btn" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+        <span class="cart-count">0</span>
+      </button>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <div class="breadcrumb">Home / <span>Medicines</span></div>
+    <div class="eyebrow" style="justify-content:center">Full Catalog</div>
+    <h1>Medicines, explained clearly</h1>
+    <p>Every listing includes what it's used for, its packaging and its price, so you always know what you're ordering. Items marked Prescription require a valid prescription at delivery.</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="filter-bar reveal">
+      <button class="filter-chip active" data-filter="all">All</button>
+      <button class="filter-chip" data-filter="pain">Pain Relief</button>
+      <button class="filter-chip" data-filter="vitamins">Vitamins &amp; Supplements</button>
+      <button class="filter-chip" data-filter="antibiotics">Antibiotics</button>
+      <button class="filter-chip" data-filter="chronic">Chronic Care</button>
+      <button class="filter-chip" data-filter="skin">Skin Care</button>
+      <button class="filter-chip" data-filter="baby">Baby &amp; Child</button>
+      <button class="filter-chip" data-filter="firstaid">First Aid</button>
+    </div>
+
+    <div class="med-grid">
+
+      <!-- Pain Relief -->
+      <div class="glass-card med-card reveal" data-category="pain">
+        <div class="med-thumb"><span class="med-tag">Pain Relief</span><img src="images/Paracetamol 500mg.jpg" alt="Paracetamol 500mg tablet"></div>
+        <h3>Paracetamol 500mg</h3>
+        <p class="med-use">Film-coated tablets for headaches, fever and mild-to-moderate pain. 10 tablets per strip.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 120<span> / 1 Strip</span></div>
+          <button class="add-btn" data-add-to-cart data-id="para500" data-name="Paracetamol 500mg" data-price="120" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+      <div class="glass-card med-card reveal" data-category="pain">
+        <div class="med-thumb"><span class="med-tag">Pain Relief</span><img src="images/Ibuprofen 200mg.jpg" alt="Ibuprofen 200mg tablet"></div>
+        <h3>Ibuprofen 200mg</h3>
+        <p class="med-use">Anti-inflammatory tablets for muscle pain, joint pain and reducing fever. 24 tablets per Carton.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 360<span> / 1 Carton</span></div>
+          <button class="add-btn" data-add-to-cart data-id="ibu200" data-name="Ibuprofen 200mg" data-price="360" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+      <div class="glass-card med-card reveal" data-category="pain">
+        <div class="med-thumb"><span class="med-tag">Pain Relief</span><img src="images/Menthol Pain Relief Gel.jpg" alt="Menthol Pain Relief Gel"></div>
+        <h3>Menthol Pain Relief Gel</h3>
+        <p class="med-use">Topical gel that soothes minor muscle aches and stiffness. 89ml tube.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 450<span> / 1 Tube</span></div>
+          <button class="add-btn" data-add-to-cart data-id="gel30" data-name="Menthol Pain Relief Gel" data-price="450" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+      <!-- Vitamins -->
+      <div class="glass-card med-card reveal" data-category="vitamins">
+        <div class="med-thumb"><span class="med-tag">Vitamins</span><img src="images/Vitamin C 1000mg.jpg" alt="Vitamin C 1000mg tablet"></div>
+        <h3>Vitamin C 1000mg</h3>
+        <p class="med-use">Daily chewable that support normal immune function. 9.1g per one packet.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 60<span> / 1 Packet</span></div>
+          <button class="add-btn" data-add-to-cart data-id="vitc1000" data-name="Vitamin C 1000mg" data-price="60" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+      <div class="glass-card med-card reveal" data-category="vitamins">
+        <div class="med-thumb"><span class="med-tag">Vitamins</span><img src="images/Multivitamin Complex.jpg" alt="Multivitamin Complex tablet"></div>
+        <h3>Multivitamin Complex</h3>
+        <p class="med-use">Daily multivitamin covering B1, B6 and B12. 60 tablets per Carton.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 1,450<span> / 1 Carton</span></div>
+          <button class="add-btn" data-add-to-cart data-id="multivit60" data-name="Multivitamin Complex" data-price="1450" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+      <div class="glass-card med-card reveal" data-category="vitamins">
+        <div class="med-thumb"><span class="med-tag">Vitamins</span><img src="images/Calcium + Vitamin D3.jpg" alt="Calcium + Vitamin D3 tablet"></div>
+        <h3>Calcium + Vitamin D3</h3>
+        <p class="med-use">Supports bone strength and calcium absorption. 60 tablets per Carton.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 1,100<span> / 1 Carton</span></div>
+          <button class="add-btn" data-add-to-cart data-id="cald3" data-name="Calcium + Vitamin D3" data-price="1100" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+      <!-- Antibiotics (Rx) -->
+      <div class="glass-card med-card reveal" data-category="antibiotics">
+        <div class="med-thumb"><span class="med-tag">Antibiotic</span><img src="images/Amoxicillin 500mg.jpg" alt="Amoxicillin 500mg tablet"></div>
+        <h3>Amoxicillin 500mg</h3>
+        <p class="med-use">Broad-spectrum antibiotic capsules for bacterial infections, as directed by a doctor. 21 capsules per Carton.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 3,800<span> / 1 Carton</span></div>
+          <button class="add-btn" data-add-to-cart data-id="amox500" data-name="Amoxicillin 500mg" data-price="3800" aria-label="Add to cart">+</button>
+        </div>
+        <div class="rx-note">⚕ Requires a valid prescription, verified at delivery.</div>
+      </div>
+
+      <div class="glass-card med-card reveal" data-category="antibiotics">
+        <div class="med-thumb"><span class="med-tag">Antibiotic</span><img src="images/Azithromycin 250mg.jpg" alt="Azithromycin 250mg tablet"></div>
+        <h3>Azithromycin 250mg</h3>
+        <p class="med-use">Short-course antibiotic tablets prescribed for respiratory and skin infections. 4 tablets per Carton.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 520<span> / 1 Carton</span></div>
+          <button class="add-btn" data-add-to-cart data-id="azith250" data-name="Azithromycin 250mg" data-price="520" aria-label="Add to cart">+</button>
+        </div>
+        <div class="rx-note">⚕ Requires a valid prescription, verified at delivery.</div>
+      </div>
+
+      <div class="glass-card med-card reveal" data-category="antibiotics">
+        <div class="med-thumb"><span class="med-tag">Antibiotic</span><img src="images/Ciprofloxacin 500mg.jpg" alt="Ciprofloxacin 500mg tablet"></div>
+        <h3>Ciprofloxacin 500mg</h3>
+        <p class="med-use">Broad-spectrum antibiotic tablets used to treat various bacterial infections, as directed by a doctor. 20 tablets per carton.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 1,900<span> / 1 Carton</span></div>
+          <button class="add-btn" data-add-to-cart data-id="cipro500" data-name="Ciprofloxacin 500mg" data-price="1900" aria-label="Add to cart">+</button>
+        </div>
+        <div class="rx-note">⚕ Requires a valid prescription, verified at delivery.</div>
+      </div>
+
+      <!-- Chronic care -->
+      <div class="glass-card med-card reveal" data-category="chronic">
+        <div class="med-thumb"><span class="med-tag">Diabetes Care</span><img src="images/Metformin 500mg.jpg" alt="Metformin 500mg tablet"></div>
+        <h3>Metformin 500mg</h3>
+        <p class="med-use">Daily tablets that help manage blood sugar levels in type 2 diabetes. 28 tablets per Carton.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 476<span> / 1 Carton</span></div>
+          <button class="add-btn" data-add-to-cart data-id="metf500" data-name="Metformin 500mg" data-price="476" aria-label="Add to cart">+</button>
+        </div>
+        <div class="rx-note">⚕ Requires a valid prescription, verified at delivery.</div>
+      </div>
+
+      <div class="glass-card med-card reveal" data-category="chronic">
+        <div class="med-thumb"><span class="med-tag">Blood Pressure</span><img src="images/Amlodipine 5mg.jpg" alt="Amlodipine 5mg tablet"></div>
+        <h3>Amlodipine 5mg</h3>
+        <p class="med-use">Daily tablets used to manage high blood pressure and angina. 28 tablets per Carton.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 385<span> / 1 Carton</span></div>
+          <button class="add-btn" data-add-to-cart data-id="amlo5" data-name="Amlodipine 5mg" data-price="385" aria-label="Add to cart">+</button>
+        </div>
+        <div class="rx-note">⚕ Requires a valid prescription, verified at delivery.</div>
+      </div>
+
+      <div class="glass-card med-card reveal" data-category="chronic">
+        <div class="med-thumb"><span class="med-tag">Cholesterol</span><img src="images/Atorvastatin 10mg.jpg" alt="Atorvastatin 10mg tablet"></div>
+        <h3>Atorvastatin 10mg</h3>
+        <p class="med-use">Daily medication used to lower cholesterol and triglycerides in the blood, reducing the risk of heart disease. 28 tablets per Carton.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 540<span> / 1 Carton</span></div>
+          <button class="add-btn" data-add-to-cart data-id="atorva10" data-name="Atorvastatin 10mg" data-price="540" aria-label="Add to cart">+</button>
+        </div>
+        <div class="rx-note">⚕ Requires a valid prescription, verified at delivery.</div>
+      </div>
+
+      <!-- Skin care -->
+      <div class="glass-card med-card reveal" data-category="skin">
+        <div class="med-thumb"><span class="med-tag">Skin Care</span><img src="images/Hydrocortisone Cream.jpg" alt="Hydrocortisone Cream 1%"></div>
+        <h3>Hydrocortisone Cream 1%</h3>
+        <p class="med-use">Mild topical cream for itching, redness and skin irritation. 20g tube.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 390<span> / 1 Tube</span></div>
+          <button class="add-btn" data-add-to-cart data-id="hydro20" data-name="Hydrocortisone Cream 1%" data-price="390" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+      <div class="glass-card med-card reveal" data-category="skin">
+        <div class="med-thumb"><span class="med-tag">Skin Care</span><img src="images/Fusidic Acid Cream.jpg" alt="Fusidic Acid Cream 2%"></div>
+        <h3>Fusidic Acid Cream 2%</h3>
+        <p class="med-use">Topical antibacterial cream used to treat various bacterial skin infections like impetigo and infected eczema. 5g tube.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 280<span> / 1 Tube</span></div>
+          <button class="add-btn" data-add-to-cart data-id="fusidic15" data-name="Fusidic Acid Cream 2%" data-price="280" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+      <div class="glass-card med-card reveal" data-category="skin">
+        <div class="med-thumb"><span class="med-tag">Skin Care</span><img src="images/Sunscreen SPF 50.jpg" alt="Sunscreen SPF 50"></div>
+        <h3>Sunscreen SPF 50</h3>
+        <p class="med-use">Broad-spectrum, lightweight daily sunscreen lotion. 75ml tube.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 1,500<span> / 1 Tube</span></div>
+          <button class="add-btn" data-add-to-cart data-id="spf50" data-name="Sunscreen SPF 50" data-price="1500" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+      <!-- Baby & Child -->
+      <div class="glass-card med-card reveal" data-category="baby">
+        <div class="med-thumb"><span class="med-tag">Baby &amp; Child</span><img src="images/Children's Paracetamol Syrup.jpg" alt="Children's Paracetamol Syrup"></svg></div>
+        <h3>Children's Paracetamol Syrup</h3>
+        <p class="med-use">Sugar-free syrup for fever and pain relief in children. 100ml bottle, dosing cup included.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 480<span> / 1 Bottle</span></div>
+          <button class="add-btn" data-add-to-cart data-id="chsyrup100" data-name="Children's Paracetamol Syrup" data-price="480" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+      <div class="glass-card med-card reveal" data-category="baby">
+        <div class="med-thumb"><span class="med-tag">Baby &amp; Child</span><img src="images/Baby Rehydration Salts.jpg" alt="Baby Rehydration Salts"></div>
+        <h3>Baby Rehydration Salts</h3>
+        <p class="med-use">Oral rehydration sachets to help replace fluids lost from mild dehydration. Box of 10 sachets.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 1,200<span> / 1 Carton</span></div>
+          <button class="add-btn" data-add-to-cart data-id="ors10" data-name="Baby Rehydration Salts" data-price="1200" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+      <div class="glass-card med-card reveal" data-category="baby">
+        <div class="med-thumb"><span class="med-tag">Baby &amp; Child</span><img src="images/Infant Gripe Water.jpg" alt="Infant Gripe Water"></div>
+        <h3>Infant Gripe Water</h3>
+        <p class="med-use">Gentle liquid formula to relieve colic, gas, and stomach discomfort in infants and babies. 200ml bottle.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 560<span> / 1 Bottle</span></div>
+          <button class="add-btn" data-add-to-cart data-id="gripe150" data-name="Infant Gripe Water" data-price="560" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+      <!-- First aid -->
+      <div class="glass-card med-card reveal" data-category="firstaid">
+        <div class="med-thumb"><span class="med-tag">First Aid</span><img src="images/Antiseptic Solution.jpg" alt="Antiseptic Solution"></div>
+        <h3>Antiseptic Solution</h3>
+        <p class="med-use">Cleansing solution for minor cuts, grazes and burns. 450ml bottle.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 1,760<span> / 1 Bottle</span></div>
+          <button class="add-btn" data-add-to-cart data-id="antisep100" data-name="Antiseptic Solution" data-price="1760" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+      <div class="glass-card med-card reveal" data-category="firstaid">
+        <div class="med-thumb"><span class="med-tag">First Aid</span><img src="images/Adhesive Bandage Pack.jpg" alt="Adhesive Bandage Pack"></div>
+        <h3>Adhesive Bandage Pack</h3>
+        <p class="med-use">Assorted waterproof plasters for everyday cuts and blisters. Box of 30.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 260<span> / 1 Carton</span></div>
+          <button class="add-btn" data-add-to-cart data-id="bandage40" data-name="Adhesive Bandage Pack" data-price="260" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+      <div class="glass-card med-card reveal" data-category="firstaid">
+        <div class="med-thumb"><span class="med-tag">First Aid</span><img src="images/Povidone-Iodine Solution.jpg" alt="Povidone-Iodine Antiseptic Solution"></div>
+        <h3>Povidone-Iodine Solution 10%</h3>
+        <p class="med-use">Antiseptic liquid for treating minor cuts, scrapes, and burns to prevent infection. 100ml bottle.</p>
+        <div class="med-meta">
+          <div class="med-price">Rs. 1,070<span> / 1 Bottle</span></div>
+          <button class="add-btn" data-add-to-cart data-id="povidone30" data-name="Povidone-Iodine Solution 10%" data-price="1070" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="cta-band reveal">
+      <h2>Can't find what you're looking for?</h2>
+      <p>Our support team can help you locate a specific medicine or answer product questions.</p>
+      <a href="contact.html" class="btn btn-primary">Contact Support</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="pulse-dot"></span>e-Drug-Delivery</div>
+        <p>A student project reimagining how an online drug distribution center can present medicine information and deliveries clearly and safely.</p>
+      </div>
+      <div>
+        <h5>Navigate</h5>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="medicines.html">Medicines</a></li>
+          <li><a href="order.html">Order</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <ul class="footer-links">
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="contact.html#faq">FAQ</a></li>
+          <li><a href="order.html">Track Order</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Get in Touch</h5>
+        <ul class="footer-links">
+          <li>support@e-drugdelivery.lk</li>
+          <li>+94 11 000 0000</li>
+          <li>Kurunegala, Sri Lanka</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 e-Drug-Delivery. Built for Your Future.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="cart-overlay"></div>
+<aside class="cart-drawer">
+  <div class="cart-head">
+    <h3 style="margin:0;font-size:1.1rem;">Your Cart</h3>
+    <button class="cart-close" aria-label="Close cart">&times;</button>
+  </div>
+  <div class="cart-items"></div>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><span class="cart-total-amt">Rs. 0.00</span></div>
+    <button class="btn btn-primary btn-block" data-go-checkout>Checkout</button>
+  </div>
+</aside>
+
+<button class="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
